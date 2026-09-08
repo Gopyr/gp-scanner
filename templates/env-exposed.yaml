@@ -1,0 +1,12 @@
+id: env-exposed
+info:
+  name: DotEnv File Exposed
+  severity: critical
+requests:
+  - method: GET
+    path: /.env
+    matchers:
+      - type: status
+        value: 200
+      - type: word
+        value: [DB_PASSWORD, API_KEY, SECRET]

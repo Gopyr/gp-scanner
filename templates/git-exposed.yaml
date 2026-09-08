@@ -1,0 +1,12 @@
+id: git-exposed
+info:
+  name: Git Directory Exposed
+  severity: high
+requests:
+  - method: GET
+    path: /.git/config
+    matchers:
+      - type: status
+        value: 200
+      - type: word
+        value: [core]
