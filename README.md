@@ -47,3 +47,4 @@ requests:
 ## Lisensi
 
 [MIT License](LICENSE)
+- 2026-11-11 test: cover edge case for empty list
