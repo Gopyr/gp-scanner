@@ -48,3 +48,4 @@ requests:
 
 [MIT License](LICENSE)
 - 2026-11-11 test: cover edge case for empty list
+- 2026-11-14 fix: guard against undefined config value
