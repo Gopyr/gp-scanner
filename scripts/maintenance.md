@@ -1,0 +1,1 @@
+- 2026-11-15 perf: cache resolved paths
