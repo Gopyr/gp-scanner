@@ -1,0 +1,1 @@
+- 2026-11-17 chore: prune unused dependencies
