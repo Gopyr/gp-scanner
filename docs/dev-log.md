@@ -1,1 +1,2 @@
 - 2026-11-21 feat: lazy init heavy module
+- 2026-11-26 perf: avoid redundant re-render
